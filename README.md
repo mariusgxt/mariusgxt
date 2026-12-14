@@ -46,8 +46,6 @@
 ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mariusgxt&theme=tokyonight)
 
 </div>
----
-
 ## 🛠️ Tech Stack & Tools
 
 <div align="center">
